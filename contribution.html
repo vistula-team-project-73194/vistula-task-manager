@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Contribution</title>
+</head>
+<body>
+  <h1>Team Contribution</h1>
+  <p>Contributor Student ID: <span id="contributor-student-id"></span></p>
+  <button id="load-contributor" type="button">Show Contributor</button>
+  <p><a href="./index.html">Back to Task Manager</a></p>
+  <script>
+    document.getElementById("load-contributor").addEventListener("click", async () => {
+      const output = document.getElementById("contributor-student-id");
+      try {
+        const response = await fetch("./contribution.json");
+        if (!response.ok) throw new Error("Could not load contribution.json");
+        const data = await response.json();
+        output.textContent = data.contributorStudentId;
+      } catch (error) {
+        output.textContent = "Could not load contributor.";
+        console.error(error);
+      }
+    });
+  </script>
+</body>
+</html>
