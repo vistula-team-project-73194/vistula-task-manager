@@ -6,7 +6,7 @@ A simple task manager built with HTML, CSS, JavaScript, and the Supabase REST AP
 
 - **Student ID:** 73194
 - **Primary repository:** https://github.com/Vitalii73194/vistula-task-manager
-- **Live application:** https://vitalii73194.github.io/vistula-task-manager/
+- **Live application:** https://vistula-team-project-73194.github.io/vistula-task-manager/
 
 ## Work arrangement
 
